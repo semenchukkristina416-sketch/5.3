@@ -1,0 +1,9 @@
+﻿  5.3.cpp
+C:\Users\Kristina\Desktop\Student\5.3\5.3.cpp(43,8): error C2374: n: переопределение; множественная инициализация
+      C:\Users\Kristina\Desktop\Student\5.3\5.3.cpp(40,8):
+       см. объявление "n"
+  
+C:\Users\Kristina\Desktop\Student\5.3\5.3.cpp(43,8): error C2086: int n: переопределение
+      C:\Users\Kristina\Desktop\Student\5.3\5.3.cpp(40,8):
+       см. объявление "n"
+  
